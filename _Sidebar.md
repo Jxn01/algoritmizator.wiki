@@ -1,4 +1,4 @@
-# Project Sidebar
+# Sidebar
 
 - [Home Page](/Jxn01/algoritmizator/wiki)
 - **Documentation**
