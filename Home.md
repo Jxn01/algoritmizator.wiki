@@ -186,10 +186,6 @@ Megjegyzések
 - Az alkalmazás üzembehelyezése előtt győződj meg róla, hogy a Laravel cache és konfigurációs fájlok frissítve vannak.
 - Az alkalmazás frontend része azzal a feltételezéssel lett megírva, hogy a backend és a frontend azonos szerveren futnak, sőt, az index.php fájl az /algoritmizator mappában található. Ez könnyen megvalósítható egy mappahivatkozás létrehozásával.
 
-## Licensz
-
-Az alkalmazás a MIT licensz alatt érhető el. További információért olvasd el a [LICENSE](LICENSE) fájlt.
-
 ## Kapcsolat
 
 Ha bármilyen kérdésed vagy észrevételed van az alkalmazással kapcsolatban, kérlek vedd fel a kapcsolatot velem az alábbi email címen:
